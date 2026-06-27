@@ -1,0 +1,6 @@
+.codex_tmp/
+cloud/render/.git/
+cloud/render/.git.local-backup/
+.env
+.DS_Store
+Thumbs.db

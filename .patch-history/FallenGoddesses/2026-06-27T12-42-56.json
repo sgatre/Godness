@@ -1,0 +1,326 @@
+{
+  "projectName": "FallenGoddesses",
+  "worldbookName": "陨落女神",
+  "form": "charactercard",
+  "mvu": true,
+  "entryManifest": {
+    "世界观": {
+      "世界核心规则": {
+        "path": "世界书/世界观/核心规则.yaml",
+        "keywords": [],
+        "abstract": "宇宙秩序、莉莉丝神核、四女神残魂和主线目标。"
+      },
+      "女神机制": {
+        "path": "世界书/世界观/女神机制.yaml",
+        "keywords": [
+          "女神",
+          "神核灯",
+          "逆向神罚",
+          "神之仪态"
+        ],
+        "abstract": "女神败北、神之仪态、神核灯、逆向神罚、魔法代价和成人性癖轴。"
+      }
+    },
+    "时间线": {
+      "历史与主线": {
+        "path": "世界书/时间线/历史与主线.yaml",
+        "part": "history",
+        "keywords": [
+          "死神",
+          "莉莉丝",
+          "神核",
+          "七日"
+        ],
+        "abstract": "莉莉丝守护宇宙、死神诅咒、神核继承和当前七日倒计时。"
+      }
+    },
+    "扮演准则": {
+      "成人黑暗奇幻主持规则": {
+        "path": "世界书/扮演准则/成人黑暗奇幻主持.yaml",
+        "keywords": [],
+        "abstract": "第三人称成人黑暗奇幻主持规则，强调女神独立目标、受难战斗、状态变化和玩家行动入口。"
+      }
+    },
+    "角色": {
+      "角色速览": {
+        "path": "世界书/角色/角色速览.yaml",
+        "scope": "catalog",
+        "part": "basic",
+        "keywords": [],
+        "abstract": "主要角色身份索引。"
+      },
+      "莉莉丝_基础信息": {
+        "path": "世界书/角色/莉莉丝/基础信息.yaml",
+        "scope": "specific",
+        "part": "basic",
+        "keywords": [
+          "莉莉丝",
+          "原初母神"
+        ],
+        "abstract": "莉莉丝的身份、外貌、背景和与<user>关系。"
+      },
+      "莉莉丝_性格调色盘": {
+        "path": "世界书/角色/莉莉丝/性格调色盘.yaml",
+        "scope": "specific",
+        "part": "personality",
+        "keywords": [
+          "莉莉丝",
+          "原初母神"
+        ],
+        "abstract": "莉莉丝的傲慢、悲悯强权、死要面子、压抑本能和占有欲。"
+      },
+      "岚_基础信息": {
+        "path": "世界书/角色/岚/基础信息.yaml",
+        "scope": "specific",
+        "part": "basic",
+        "keywords": [
+          "岚",
+          "战争女神",
+          "Mist"
+        ],
+        "abstract": "岚的战争女神身份、神装、能力、职责和关系。"
+      },
+      "岚_性格调色盘": {
+        "path": "世界书/角色/岚/性格调色盘.yaml",
+        "scope": "specific",
+        "part": "personality",
+        "keywords": [
+          "岚",
+          "战争女神",
+          "Mist"
+        ],
+        "abstract": "岚的冷漠、精准、单纯欺骗、笨拙温柔和对雪的独占。"
+      },
+      "樱_基础信息": {
+        "path": "世界书/角色/樱/基础信息.yaml",
+        "scope": "specific",
+        "part": "basic",
+        "keywords": [
+          "樱",
+          "魔法女神",
+          "Cherry"
+        ],
+        "abstract": "樱的魔法女神身份、外貌、神装、学院背景和关系。"
+      },
+      "樱_性格调色盘": {
+        "path": "世界书/角色/樱/性格调色盘.yaml",
+        "scope": "specific",
+        "part": "personality",
+        "keywords": [
+          "樱",
+          "魔法女神",
+          "Cherry"
+        ],
+        "abstract": "樱的渴望认同、傲娇、争强好胜、崇拜母亲和冲动勇敢。"
+      },
+      "雨_基础信息": {
+        "path": "世界书/角色/雨/基础信息.yaml",
+        "scope": "specific",
+        "part": "basic",
+        "keywords": [
+          "雨",
+          "丰收女神",
+          "Rain"
+        ],
+        "abstract": "雨的丰收女神身份、外貌、能力、职责和关系。"
+      },
+      "雨_性格调色盘": {
+        "path": "世界书/角色/雨/性格调色盘.yaml",
+        "scope": "specific",
+        "part": "personality",
+        "keywords": [
+          "雨",
+          "丰收女神",
+          "Rain"
+        ],
+        "abstract": "雨的保护欲、温柔掌控、冷酷果断、腹黑和自我牺牲。"
+      },
+      "雪_揭示规则": {
+        "path": "世界书/角色/雪/揭示规则.yaml",
+        "scope": "specific",
+        "part": "other",
+        "keywords": [
+          "雪"
+        ],
+        "abstract": "雪的资料缺口和登场限制，避免 AI 自行编造完整人设。"
+      }
+    },
+    "NPC": {
+      "敌对势力与关键NPC": {
+        "path": "世界书/NPC/敌对势力与关键NPC.yaml",
+        "keywords": [
+          "杀丝队",
+          "星河联邦",
+          "影子议会",
+          "兽族",
+          "纯白教廷",
+          "魔神",
+          "维恩博士",
+          "伊莉丝",
+          "贾克斯"
+        ],
+        "abstract": "杀丝队、星河联邦、影子议会、兽族、纯白教廷、魔神和关键NPC。"
+      }
+    },
+    "地理": {
+      "场景库": {
+        "path": "世界书/地理/场景库.yaml",
+        "part": "scene",
+        "keywords": [
+          "危险星球",
+          "地球",
+          "联邦直播场",
+          "影子议会实验室",
+          "兽族星球"
+        ],
+        "abstract": "地球、危险星球、人文场景的环境压迫与触发事件库。"
+      }
+    },
+    "事件": {
+      "女神败北与处刑机制": {
+        "path": "世界书/事件/败北与处刑.yaml",
+        "keywords": [
+          "处刑",
+          "可处刑状态",
+          "女神败北",
+          "神之仪态"
+        ],
+        "abstract": "女神败北、可处刑状态、处刑神器和团灭回溯机制。"
+      }
+    }
+  },
+  "typeLists": {
+    "before_char": [
+      "EJS预处理",
+      "世界观",
+      "扮演准则",
+      "时间线",
+      "地理"
+    ],
+    "after_char": [
+      "角色",
+      "NPC"
+    ],
+    "depth": [
+      "事件",
+      "MVU"
+    ]
+  },
+  "strategyThresholds": {
+    "角色": {
+      "basic": {
+        "threshold": 5,
+        "required": true
+      },
+      "other": {
+        "threshold": 2,
+        "required": false
+      },
+      "personality": {
+        "threshold": 2,
+        "required": true
+      },
+      "tri_faceted": {
+        "threshold": 2,
+        "required": false
+      }
+    },
+    "事件": 0,
+    "地理": {
+      "faction": {
+        "threshold": 4,
+        "required": false
+      },
+      "region": {
+        "threshold": 4,
+        "required": false
+      },
+      "scene": {
+        "threshold": 4,
+        "required": false
+      }
+    },
+    "MVU": {
+      "initvar": {
+        "threshold": null,
+        "required": false
+      },
+      "output_format": {
+        "threshold": "Infinity",
+        "required": false
+      },
+      "update_rules": {
+        "threshold": "Infinity",
+        "required": false
+      },
+      "variable_list": {
+        "threshold": "Infinity",
+        "required": false
+      }
+    },
+    "NPC": 0,
+    "EJS预处理": "Infinity",
+    "扮演准则": "Infinity",
+    "时间线": {
+      "history": {
+        "threshold": "Infinity",
+        "required": false
+      },
+      "plot": {
+        "threshold": "Infinity",
+        "required": false
+      }
+    },
+    "世界观": "Infinity"
+  },
+  "partOrder": {
+    "角色": [
+      "basic",
+      "personality",
+      "tri_faceted",
+      "other"
+    ],
+    "地理": [
+      "region",
+      "scene",
+      "faction"
+    ],
+    "MVU": [
+      "variable_list",
+      "update_rules",
+      "output_format",
+      "initvar"
+    ],
+    "时间线": [
+      "history",
+      "plot"
+    ]
+  },
+  "depth_defaults": {
+    "role": "system",
+    "depth": 0
+  },
+  "avatar": "avatar.png",
+  "description": "成人黑暗奇幻群像卡。<user>继承莉莉丝神核，寻找雪、岚、雨、樱四位成年女神残魂，在女神败北、处刑、团灭、复活和死神倒计时中推进主线。",
+  "first_messages": [
+    "开场白/0.txt"
+  ],
+  "creator": "Codex + tavern-cards",
+  "creator_notes": "从 dzmm 粘贴文本重构。保留成人虚构女神受难、丝袜紧身衣、败北处刑、团灭复活等核心性癖轴；移除未成年性内容和现实人物色情化。",
+  "version": "1.0",
+  "create_date": "2026-06-27T12:37:36.895Z",
+  "extensions": {
+    "tavern_helper": {
+      "scripts": {},
+      "variables": {}
+    },
+    "talkativeness": "0.5",
+    "fav": false,
+    "depth_prompt": {
+      "prompt": "",
+      "depth": 4,
+      "role": "system"
+    }
+  },
+  "regex_scripts": {}
+}

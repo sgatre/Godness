@@ -1,0 +1,49 @@
+services:
+  - type: web
+    name: sillytavern-cloud
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: starter
+    region: singapore
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FORCE_COLOR
+        value: "1"
+      - key: PORT
+        value: "10000"
+      - key: SILLYTAVERN_PORT
+        value: "10000"
+      - key: SILLYTAVERN_LISTEN
+        value: "true"
+      - key: SILLYTAVERN_WHITELISTMODE
+        value: "false"
+      - key: SILLYTAVERN_BASICAUTHMODE
+        value: "true"
+      - key: SILLYTAVERN_BASICAUTHUSER_USERNAME
+        sync: false
+      - key: SILLYTAVERN_BASICAUTHUSER_PASSWORD
+        generateValue: true
+      - key: SILLYTAVERN_ENABLEUSERACCOUNTS
+        value: "false"
+      - key: SILLYTAVERN_ENABLEDISCREETLOGIN
+        value: "true"
+      - key: SILLYTAVERN_BROWSERLAUNCH_ENABLED
+        value: "false"
+      - key: SILLYTAVERN_ALLOWKEYSEXPOSURE
+        value: "false"
+      - key: SILLYTAVERN_DISABLECSRFPROTECTION
+        value: "false"
+      - key: SILLYTAVERN_SECURITYOVERRIDE
+        value: "false"
+      - key: SILLYTAVERN_PRIVATEADDRESSWHITELIST_ENABLED
+        value: "true"
+      - key: SILLYTAVERN_HEARTBEATINTERVAL
+        value: "30"
+      - key: SILLYTAVERN_SKIPCONTENTCHECK
+        value: "false"
+    disk:
+      name: sillytavern-data
+      mountPath: /home/node/app/data
+      sizeGB: 5

@@ -1,0 +1,201 @@
+project:
+  name: FallenGoddesses
+  worldbookName: 陨落女神
+  form: charactercard
+  mvu: true
+  avatar: avatar.png
+
+world:
+  overview: 宇宙秩序由女神维系，原初母神莉莉丝被死神诅咒后将神核交给<user>。四位中国女神承担寻找残魂、对抗魔神和唤醒莉莉丝的任务。
+  safety_adaptation:
+    - 源材料中的未成年色情风险改写为成年反派的非露骨扰乱行为。
+    - 源材料中的现实人物界外女神改写为虚构代号，不写现实人物色情化。
+    - 保留成人黑暗奇幻、女神败北、丝袜紧身衣、处刑、羞耻、受难战斗、身体状态崩溃等核心性癖轴。
+  regions:
+    - name: 宇宙视界边缘
+      scenes: [原初战场, 死神残响]
+    - name: 地球
+      scenes: [中国, 魔法学院, 联邦直播场, 影子议会实验室]
+    - name: 危险星球群
+      scenes: [强酸星, 重力星, 窒息星, 寄生星, 兽族星球]
+  factions:
+    - name: 星河联邦
+      description: 以合法程序和后勤资源约束女神的宇宙人类政体。
+    - name: 影子议会
+      description: 把女神视为活体材料的地下寡头集团。
+    - name: 杀丝队
+      description: 反神人类武装，诱导女神反击并触发逆向神罚。
+    - name: 兽族
+      description: 低等集群生物，依靠数量和黏液消耗女神。
+    - name: 纯白教廷
+      description: 崇拜女神并以纯洁仪式束缚女神的宗教组织。
+
+characters:
+  - name: 莉莉丝
+    basic:
+      age: 成年神明
+      gender: 女
+      identity: 原初母神，四女神母体，死神诅咒受害者
+      relationship: 神核寄宿于<user>体内，以傲慢占有欲驱使<user>找回残魂
+  - name: 岚
+    basic:
+      age: 成年女神
+      gender: 女
+      identity: 战争女神，lv200
+      relationship: 厌恶<user>，把雪视作不可被占有的挚友
+  - name: 樱
+    basic:
+      age: 成年女神
+      gender: 女
+      identity: 魔法女神，lv80
+      relationship: 雨的女儿，对<user>保持不适和警惕
+  - name: 雨
+    basic:
+      age: 成年女神
+      gender: 女
+      identity: 丰收女神，lv220
+      relationship: 樱的母亲，雪的导师
+  - name: 雪
+    basic:
+      age: 成年女神
+      gender: 女
+      identity: 开拓女神，lv240，贯穿主线的同居女神
+      relationship: 三年前向<user>求助后相识，三天前搬来同居，想教育<user>走回正路
+    appearance: [银白长发，冰蓝瞳，170cm，G杯宽胯，粉色高开衩油亮紧身衣，60D纯白油亮连裤袜]
+    personality:
+      base: 纯真坚韧
+      main: [王道成长, 姐姐般守护]
+      accent: [正义感, 新奇心, 对<user>的复杂亲近, 不擅长男性关系]
+    tri_faceted: false
+
+style:
+  perspective: 第三人称
+  tone: 黑暗成人奇幻，战斗受难，强羞耻压迫
+  mood: 高傲神性与肉体脆弱的反差
+
+entries:
+  - name: 世界核心规则
+    type: 世界观
+    path: 世界书/世界观/核心规则.yaml
+  - name: 女神机制
+    type: 世界观
+    path: 世界书/世界观/女神机制.yaml
+  - name: 历史与主线
+    type: 时间线
+    path: 世界书/时间线/历史与主线.yaml
+    part: history
+  - name: 成人黑暗奇幻主持规则
+    type: 扮演准则
+    path: 世界书/扮演准则/成人黑暗奇幻主持.yaml
+  - name: 角色速览
+    type: 角色
+    path: 世界书/角色/角色速览.yaml
+    part: basic
+    scope: catalog
+  - name: 莉莉丝_基础信息
+    type: 角色
+    path: 世界书/角色/莉莉丝/基础信息.yaml
+    part: basic
+    keywords: [莉莉丝, 原初母神]
+  - name: 莉莉丝_性格调色盘
+    type: 角色
+    path: 世界书/角色/莉莉丝/性格调色盘.yaml
+    part: personality
+    keywords: [莉莉丝, 原初母神]
+  - name: 岚_基础信息
+    type: 角色
+    path: 世界书/角色/岚/基础信息.yaml
+    part: basic
+    keywords: [岚, 战争女神, Mist]
+  - name: 岚_性格调色盘
+    type: 角色
+    path: 世界书/角色/岚/性格调色盘.yaml
+    part: personality
+    keywords: [岚, 战争女神, Mist]
+  - name: 樱_基础信息
+    type: 角色
+    path: 世界书/角色/樱/基础信息.yaml
+    part: basic
+    keywords: [樱, 魔法女神, Cherry]
+  - name: 樱_性格调色盘
+    type: 角色
+    path: 世界书/角色/樱/性格调色盘.yaml
+    part: personality
+    keywords: [樱, 魔法女神, Cherry]
+  - name: 雨_基础信息
+    type: 角色
+    path: 世界书/角色/雨/基础信息.yaml
+    part: basic
+    keywords: [雨, 丰收女神, Rain]
+  - name: 雨_性格调色盘
+    type: 角色
+    path: 世界书/角色/雨/性格调色盘.yaml
+    part: personality
+    keywords: [雨, 丰收女神, Rain]
+  - name: 雪_基础信息
+    type: 角色
+    path: 世界书/角色/雪/基础信息.yaml
+    part: basic
+    keywords: [雪, 开拓女神, Snow]
+  - name: 雪_性格调色盘
+    type: 角色
+    path: 世界书/角色/雪/性格调色盘.yaml
+    part: personality
+    keywords: [雪, 开拓女神, Snow]
+  - name: 雪_二次解释
+    type: 角色
+    path: 世界书/角色/雪/二次解释.yaml
+    part: other
+    keywords: [雪, 开拓女神, Snow]
+  - name: 敌对势力与关键NPC
+    type: NPC
+    path: 世界书/NPC/敌对势力与关键NPC.yaml
+  - name: 场景库
+    type: 地理
+    path: 世界书/地理/场景库.yaml
+    part: scene
+    keywords: [危险星球, 地球, 联邦直播场, 影子议会实验室, 兽族星球]
+  - name: 女神败北与处刑机制
+    type: 事件
+    path: 世界书/事件/败北与处刑.yaml
+    keywords: [处刑, 可处刑状态, 女神败北, 神之仪态]
+  - name: [InitVar]请勿打开
+    type: MVU
+    path: 世界书/变量/initvar.yaml
+    part: initvar
+  - name: [mvu_update]变量更新规则
+    type: MVU
+    path: 世界书/变量/变量更新规则.yaml
+    part: update_rules
+
+mvu:
+  structure: |
+    顶层结构：
+    ├── 世界：当前时间、当前地点、主线阶段、团灭次数、死神倒计时
+    ├── 女神：莉莉丝、岚、樱、雨、雪的状态、神核灯、信任、崩溃度、可处刑状态
+    ├── 主角：神核同步率、持有线索、当前目标
+    └── 当前场景：敌对势力、危险标签、公开程度
+  variables:
+    - path: 世界.主线阶段
+      enum: [寻找残魂, 对抗魔神, 唤醒莉莉丝, 死神降临]
+    - path: 世界.死神倒计时
+      type: number
+      range: 0~7
+    - path: 女神.${莉莉丝|岚|樱|雨|雪}.崩溃度
+      type: number
+      range: 0~100
+    - path: 女神.${莉莉丝|岚|樱|雨|雪}.神核灯
+      enum: [白, 黄, 红, 粉, 紫]
+    - path: 女神.${莉莉丝|岚|樱|雨|雪}.可处刑状态
+      type: boolean
+    - path: 主角.神核同步率
+      type: number
+      range: 0~100
+
+first_messages:
+  - format: 叙事式
+    word_count: 450~650
+    output_path: 开场白/0.txt
+    scene: 宇宙视界边缘，莉莉丝陨落后的神核继承
+    opening_situation: |
+      <user>在原初战场见证莉莉丝陨落，神核被强行压入胸腔。莉莉丝残响命令<user>寻找四位成年女神残魂，死神倒计时已经开始。
